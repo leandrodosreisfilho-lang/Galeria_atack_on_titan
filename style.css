@@ -1,0 +1,40 @@
+*
+
+body{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+main{
+    flex-direction: column;
+    display: flex;
+    gap: 100px;
+}
+
+
+h1{ 
+    text-align: center;
+    font-size: 128px;
+    color: aliceblue;
+}
+
+.personagens-conteiner{
+    display: flex;
+    gap: 100px;
+}
+
+.personagens-conteiner img{
+    width: 1000px;
+    height: 1000px;
+    border: 10px solid #b00052;
+}
+
+.personagens-conteiner:hover{
+    transform: scale(1.2);
+    transition: 10s;
+}
+
